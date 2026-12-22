@@ -1,0 +1,11 @@
+.pc { width: 88%; height: 88%; border-radius: 50%; display: flex; align-items: center; justify-content: center; position: relative; z-index: 4; }
+.pc.w { background: #fff; color: #000; box-shadow: 0 0 0 2px #fff, 0 0 0 3px #333; }
+.pc.b { background: #5a3516; box-shadow: 0 0 0 2px #2b1707, 0 0 0 3px #f1d9b8; }
+.pc span { font-size: 0.78em; }
+.badge { position: absolute; font: 700 calc(var(--cs) * 0.26) system-ui; color: #fff; border-radius: 6px; padding: 0 3px; z-index: 5; }
+.badge.cnt { right: 1px; bottom: 0; background: #c0392b; }
+.badge.stk { left: 1px; top: 0; background: #1a9a4a; }
+.pc.slide { animation: slide 0.28s ease-out; }
+@keyframes slide { from { transform: translate(calc(var(--dx) * var(--cs)), calc(var(--dy) * var(--cs))); } to { transform: none; } }
+.pc.pop { animation: pop 0.45s ease-out; }
+@keyframes pop { 0% { transform: scale(0.2); opacity: 0; } 70% { transform: scale(1.25); opacity: 1; } 100% { transform: scale(1); } }
